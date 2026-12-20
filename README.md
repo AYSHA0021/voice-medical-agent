@@ -11,6 +11,10 @@
 ![TTS](https://img.shields.io/badge/TTS-Azure%20Neural%20·%20OpenAI%20·%20ElevenLabs-0078D4)
 ![Languages](https://img.shields.io/badge/Languages-Urdu%20·%20Sindhi%20·%20English-2ea44f)
 
+<img src="assets/voice_agent_demo.gif" width="70%" alt="Voice Medical Agent UI walkthrough">
+
+<sub>UI walkthrough: switch language (اردو · سنڌي · EN) → start call → record → doctor replies. The conversation is a scripted sample for the demo.</sub>
+
 </div>
 
 ---
