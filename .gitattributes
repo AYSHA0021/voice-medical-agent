@@ -1,0 +1,2 @@
+# Count Python as the main language (the web UI is a single HTML file)
+static/*.html linguist-detectable=false
